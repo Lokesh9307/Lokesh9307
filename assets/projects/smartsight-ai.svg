@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="252" viewBox="0 0 670 252">
+<defs></defs><rect width="670" height="252" rx="22" fill="#0B1211"/>
+<rect x="1" y="1" width="668" height="250" rx="16" fill="#111C1A" stroke="#40564A"/>
+<path d="M18 17H650" stroke="#40564A"/><text x="30" y="34" font-family="monospace" font-size="10" letter-spacing="2" fill="#C6A56A">PROJECT / 04  —  CONNECTED</text>
+<text x="30" y="91" font-family="Georgia,serif" font-size="36" fill="#EAE4D7">SMARTSIGHT AI</text>
+<text x="32" y="122" font-family="monospace" font-size="12" letter-spacing="1" fill="#C6A56A">INTELLIGENCE FROM CONNECTED ENVIRONMENTS</text>
+<text x="32" y="151" font-family="sans-serif" font-size="12" fill="#A9B2A5">Telemetry, anomaly detection, retrieval and</text><text x="32" y="168" font-family="sans-serif" font-size="12" fill="#A9B2A5">AI-assisted insights.</text>
+<rect x="34" y="190" width="82" height="25" rx="5" fill="#1A2B25" stroke="#455E50"/><text x="75.0" y="207" font-family="monospace" font-size="10" text-anchor="middle" fill="#EAE4D7">IOT</text><rect x="146" y="190" width="82" height="25" rx="5" fill="#1A2B25" stroke="#455E50"/><text x="187.0" y="207" font-family="monospace" font-size="10" text-anchor="middle" fill="#EAE4D7">RAG</text><rect x="258" y="190" width="82" height="25" rx="5" fill="#1A2B25" stroke="#455E50"/><text x="299.0" y="207" font-family="monospace" font-size="10" text-anchor="middle" fill="#EAE4D7">AI</text><rect x="370" y="190" width="82" height="25" rx="5" fill="#1A2B25" stroke="#455E50"/><text x="411.0" y="207" font-family="monospace" font-size="10" text-anchor="middle" fill="#EAE4D7">NEXT.JS</text>
+<path d="M425 48V214" stroke="#354C40" stroke-dasharray="3 6"/>
+<path d="M445 125 C470 55 495 195 520 125 S570 55 595 125" fill="none" stroke="#8EA99A" stroke-width="4"/><path d="M445 145 C470 75 495 215 520 145 S570 75 595 145" fill="none" stroke="#C6A56A" stroke-width="2" stroke-opacity=".7"/><circle cx="520" cy="125" r="8" fill="#C6A56A"/>
+<text x="630" y="235" font-family="monospace" font-size="9" text-anchor="end" fill="#718476">LOKESH / WORKS</text>
+</svg>

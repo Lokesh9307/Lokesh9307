@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="252" viewBox="0 0 670 252">
+<defs></defs><rect width="670" height="252" rx="22" fill="#0B1211"/>
+<rect x="1" y="1" width="668" height="250" rx="16" fill="#111C1A" stroke="#40564A"/>
+<path d="M18 17H650" stroke="#40564A"/><text x="30" y="34" font-family="monospace" font-size="10" letter-spacing="2" fill="#C6A56A">PROJECT / 03  —  APPLIED AI</text>
+<text x="30" y="91" font-family="Georgia,serif" font-size="36" fill="#EAE4D7">CIRCUIT AI</text>
+<text x="32" y="122" font-family="monospace" font-size="12" letter-spacing="1" fill="#C6A56A">AI-ASSISTED CIRCUIT WORKFLOWS</text>
+<text x="32" y="151" font-family="sans-serif" font-size="12" fill="#A9B2A5">Exploring AI-assisted circuit generation with a</text><text x="32" y="168" font-family="sans-serif" font-size="12" fill="#A9B2A5">separated frontend and API.</text>
+<rect x="34" y="190" width="82" height="25" rx="5" fill="#1A2B25" stroke="#455E50"/><text x="75.0" y="207" font-family="monospace" font-size="10" text-anchor="middle" fill="#EAE4D7">NEXT.JS</text><rect x="146" y="190" width="82" height="25" rx="5" fill="#1A2B25" stroke="#455E50"/><text x="187.0" y="207" font-family="monospace" font-size="10" text-anchor="middle" fill="#EAE4D7">NODE.JS</text><rect x="258" y="190" width="82" height="25" rx="5" fill="#1A2B25" stroke="#455E50"/><text x="299.0" y="207" font-family="monospace" font-size="10" text-anchor="middle" fill="#EAE4D7">AI</text>
+<path d="M425 48V214" stroke="#354C40" stroke-dasharray="3 6"/>
+<g fill="none" stroke="#8EA99A" stroke-width="3"><path d="M470 58H520V95H570V58H600M470 190H510V153H570V190H600M535 58V190M470 124H600"/></g><g fill="#C6A56A"><circle cx="470" cy="58" r="6"/><circle cx="600" cy="58" r="6"/><circle cx="470" cy="190" r="6"/><circle cx="600" cy="190" r="6"/><circle cx="535" cy="124" r="9"/></g>
+<text x="630" y="235" font-family="monospace" font-size="9" text-anchor="end" fill="#718476">LOKESH / WORKS</text>
+</svg>

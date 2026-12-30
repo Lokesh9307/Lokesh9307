@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="312" viewBox="0 0 1100 312">
+<defs></defs><rect width="1100" height="312" rx="22" fill="#0B1211"/>
+<rect x="1" y="1" width="1098" height="310" rx="18" fill="#111C1A" stroke="#344A40"/>
+<text x="30" y="38" font-family="monospace" font-size="13" letter-spacing="3" fill="#C6A56A">SYSTEMS THINKING / FROM SIGNAL TO DECISION</text>
+<g stroke="#53685D" stroke-width="2" fill="none"><path d="M215 164H270 M420 164H475 M625 164H680 M830 164H885"/><path d="M255 157l15 7-15 7 M460 157l15 7-15 7 M665 157l15 7-15 7 M870 157l15 7-15 7"/></g>
+<rect x="40" y="112" width="150" height="104" rx="11" fill="#172923" stroke="#C6A56A" stroke-opacity=".7"/>
+<text x="115" y="151" font-family="monospace" font-size="13" text-anchor="middle" fill="#C6A56A">SIGNAL</text>
+<text x="115" y="180" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#EAE4D7">Sensors / Events</text><rect x="270" y="112" width="150" height="104" rx="11" fill="#172923" stroke="#C6A56A" stroke-opacity=".7"/>
+<text x="345" y="151" font-family="monospace" font-size="13" text-anchor="middle" fill="#C6A56A">INGEST</text>
+<text x="345" y="180" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#EAE4D7">APIs / Queues</text><rect x="475" y="112" width="150" height="104" rx="11" fill="#172923" stroke="#C6A56A" stroke-opacity=".7"/>
+<text x="550" y="151" font-family="monospace" font-size="13" text-anchor="middle" fill="#C6A56A">PROCESS</text>
+<text x="550" y="180" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#EAE4D7">Workers / Logic</text><rect x="680" y="112" width="150" height="104" rx="11" fill="#172923" stroke="#C6A56A" stroke-opacity=".7"/>
+<text x="755" y="151" font-family="monospace" font-size="13" text-anchor="middle" fill="#C6A56A">INTELLIGENCE</text>
+<text x="755" y="180" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#EAE4D7">Models / Rules</text><rect x="885" y="112" width="150" height="104" rx="11" fill="#172923" stroke="#C6A56A" stroke-opacity=".7"/>
+<text x="960" y="151" font-family="monospace" font-size="13" text-anchor="middle" fill="#C6A56A">ACTION</text>
+<text x="960" y="180" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#EAE4D7">Product / Alerts</text><path d="M115 235V260H985V235" fill="none" stroke="#40594C" stroke-dasharray="4 6"/>
+<text x="550" y="286" font-family="monospace" font-size="11" text-anchor="middle" letter-spacing="2" fill="#A9B2A5">OBSERVABILITY  ·  RELIABILITY  ·  FEEDBACK</text></svg>

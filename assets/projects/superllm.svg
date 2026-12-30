@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="252" viewBox="0 0 670 252">
+<defs></defs><rect width="670" height="252" rx="22" fill="#0B1211"/>
+<rect x="1" y="1" width="668" height="250" rx="16" fill="#111C1A" stroke="#40564A"/>
+<path d="M18 17H650" stroke="#40564A"/><text x="30" y="34" font-family="monospace" font-size="10" letter-spacing="2" fill="#C6A56A">PROJECT / 01  —  AI</text>
+<text x="30" y="91" font-family="Georgia,serif" font-size="36" fill="#EAE4D7">SUPERLLM</text>
+<text x="32" y="122" font-family="monospace" font-size="12" letter-spacing="1" fill="#C6A56A">MULTI-MODEL AI WORKSPACE</text>
+<text x="32" y="151" font-family="sans-serif" font-size="12" fill="#A9B2A5">Model providers, orchestration and intelligent</text><text x="32" y="168" font-family="sans-serif" font-size="12" fill="#A9B2A5">workflows.</text>
+<rect x="34" y="190" width="82" height="25" rx="5" fill="#1A2B25" stroke="#455E50"/><text x="75.0" y="207" font-family="monospace" font-size="10" text-anchor="middle" fill="#EAE4D7">NEXT.JS</text><rect x="146" y="190" width="82" height="25" rx="5" fill="#1A2B25" stroke="#455E50"/><text x="187.0" y="207" font-family="monospace" font-size="10" text-anchor="middle" fill="#EAE4D7">FASTAPI</text><rect x="258" y="190" width="82" height="25" rx="5" fill="#1A2B25" stroke="#455E50"/><text x="299.0" y="207" font-family="monospace" font-size="10" text-anchor="middle" fill="#EAE4D7">NODE.JS</text><rect x="370" y="190" width="82" height="25" rx="5" fill="#1A2B25" stroke="#455E50"/><text x="411.0" y="207" font-family="monospace" font-size="10" text-anchor="middle" fill="#EAE4D7">LLMS</text>
+<path d="M425 48V214" stroke="#354C40" stroke-dasharray="3 6"/>
+<circle cx="535" cy="125" r="80" fill="none" stroke="#8EA99A" stroke-opacity=".45"/><circle cx="535" cy="125" r="57" fill="none" stroke="#C6A56A"/><circle cx="535" cy="125" r="30" fill="#20382D" stroke="#8EA99A"/><path d="M455 125H615M535 45V205M478 68L592 182M592 68L478 182" stroke="#496153"/><circle cx="535" cy="45" r="6" fill="#C6A56A"/><circle cx="615" cy="125" r="6" fill="#8EA99A"/>
+<text x="630" y="235" font-family="monospace" font-size="9" text-anchor="end" fill="#718476">LOKESH / WORKS</text>
+</svg>

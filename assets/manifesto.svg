@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="262" viewBox="0 0 1100 262">
+<defs></defs><rect width="1100" height="262" rx="22" fill="#0B1211"/>
+<rect x="1" y="1" width="1098" height="260" rx="18" fill="#111C1A" stroke="#344A40"/>
+<text x="34" y="43" font-family="monospace" font-size="13" letter-spacing="3" fill="#C6A56A">01 / WORKING PRINCIPLE</text>
+<text x="34" y="112" font-family="Georgia,serif" font-size="40" fill="#EAE4D7">I BUILD SYSTEMS</text>
+<text x="34" y="161" font-family="Georgia,serif" font-size="40" fill="#EAE4D7">THAT MAKE COMPLEXITY</text>
+<text x="34" y="210" font-family="Georgia,serif" font-size="40" fill="#C6A56A">FEEL SIMPLE.</text>
+<path d="M680 30V230" stroke="#40564A"/>
+<g font-family="monospace">
+ <text x="720" y="66" font-size="12" letter-spacing="2" fill="#8EA99A">THE WAY I THINK</text>
+ <text x="720" y="105" font-size="17" fill="#EAE4D7">01  Understand the problem</text>
+ <text x="720" y="145" font-size="17" fill="#EAE4D7">02  Design the system</text>
+ <text x="720" y="185" font-size="17" fill="#EAE4D7">03  Build, measure, refine</text>
+ <text x="720" y="222" font-size="12" fill="#A9B2A5">UTILITY  /  RELIABILITY  /  CLARITY</text>
+</g>
+</svg>
