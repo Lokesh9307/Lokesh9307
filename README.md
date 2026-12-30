@@ -71,14 +71,6 @@
 
 <!-- 03 / SELECTED WORKS -->
 
-<p align="center">
-  <img
-    src="assets/chapter.svg"
-    width="100%"
-    alt="Engineering Field Journal"
-  />
-</p>
-
 <h2 align="center">03 / SELECTED WORKS</h2>
 
 <p align="center">
