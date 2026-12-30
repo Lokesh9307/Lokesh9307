@@ -1,2 +1,194 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="442" viewBox="0 0 1100 442">
-<defs></defs><rect width="1100" height="442" rx="22" fill="#0B1211"/><rect x="1" y="1" width="1098" height="440" rx="18" fill="#111C1A" stroke="#344A40"/><text x="30" y="38" font-family="monospace" font-size="13" letter-spacing="3" fill="#C6A56A">02 / THE ENGINEERING TOOLKIT</text><rect x="28" y="65" width="510" height="166" rx="12" fill="#0D1715" stroke="#354B40"/><text x="48" y="95" font-family="monospace" font-size="12" letter-spacing="2" fill="#C6A56A">01 / APPLICATIONS</text><rect x="48" y="117" width="98" height="32" rx="7" fill="#1A2B25" stroke="#496153"/><text x="97.0" y="138" font-family="monospace" font-size="12" text-anchor="middle" fill="#EAE4D7">TypeScript</text><rect x="206" y="117" width="98" height="32" rx="7" fill="#1A2B25" stroke="#496153"/><text x="255.0" y="138" font-family="monospace" font-size="12" text-anchor="middle" fill="#EAE4D7">JavaScript</text><rect x="364" y="117" width="88" height="32" rx="7" fill="#1A2B25" stroke="#496153"/><text x="408.0" y="138" font-family="monospace" font-size="12" text-anchor="middle" fill="#EAE4D7">React</text><rect x="48" y="165" width="88" height="32" rx="7" fill="#1A2B25" stroke="#496153"/><text x="92.0" y="186" font-family="monospace" font-size="12" text-anchor="middle" fill="#EAE4D7">Next.js</text><rect x="206" y="165" width="88" height="32" rx="7" fill="#1A2B25" stroke="#496153"/><text x="250.0" y="186" font-family="monospace" font-size="12" text-anchor="middle" fill="#EAE4D7">Tailwind</text><rect x="364" y="165" width="98" height="32" rx="7" fill="#1A2B25" stroke="#496153"/><text x="413.0" y="186" font-family="monospace" font-size="12" text-anchor="middle" fill="#EAE4D7">HTML / CSS</text><rect x="562" y="65" width="510" height="166" rx="12" fill="#0D1715" stroke="#354B40"/><text x="582" y="95" font-family="monospace" font-size="12" letter-spacing="2" fill="#C6A56A">02 / SERVICES &amp; RUNTIMES</text><rect x="582" y="117" width="88" height="32" rx="7" fill="#1A2B25" stroke="#496153"/><text x="626.0" y="138" font-family="monospace" font-size="12" text-anchor="middle" fill="#EAE4D7">Node.js</text><rect x="740" y="117" width="88" height="32" rx="7" fill="#1A2B25" stroke="#496153"/><text x="784.0" y="138" font-family="monospace" font-size="12" text-anchor="middle" fill="#EAE4D7">Express</text><rect x="898" y="117" width="88" height="32" rx="7" fill="#1A2B25" stroke="#496153"/><text x="942.0" y="138" font-family="monospace" font-size="12" text-anchor="middle" fill="#EAE4D7">Python</text><rect x="582" y="165" width="88" height="32" rx="7" fill="#1A2B25" stroke="#496153"/><text x="626.0" y="186" font-family="monospace" font-size="12" text-anchor="middle" fill="#EAE4D7">FastAPI</text><rect x="740" y="165" width="88" height="32" rx="7" fill="#1A2B25" stroke="#496153"/><text x="784.0" y="186" font-family="monospace" font-size="12" text-anchor="middle" fill="#EAE4D7">Flask</text><rect x="898" y="165" width="88" height="32" rx="7" fill="#1A2B25" stroke="#496153"/><text x="942.0" y="186" font-family="monospace" font-size="12" text-anchor="middle" fill="#EAE4D7">Docker</text><rect x="28" y="254" width="510" height="166" rx="12" fill="#0D1715" stroke="#354B40"/><text x="48" y="284" font-family="monospace" font-size="12" letter-spacing="2" fill="#C6A56A">03 / DATA &amp; INFRASTRUCTURE</text><rect x="48" y="306" width="88" height="32" rx="7" fill="#1A2B25" stroke="#496153"/><text x="92.0" y="327" font-family="monospace" font-size="12" text-anchor="middle" fill="#EAE4D7">MongoDB</text><rect x="206" y="306" width="98" height="32" rx="7" fill="#1A2B25" stroke="#496153"/><text x="255.0" y="327" font-family="monospace" font-size="12" text-anchor="middle" fill="#EAE4D7">PostgreSQL</text><rect x="364" y="306" width="88" height="32" rx="7" fill="#1A2B25" stroke="#496153"/><text x="408.0" y="327" font-family="monospace" font-size="12" text-anchor="middle" fill="#EAE4D7">Redis</text><rect x="48" y="354" width="88" height="32" rx="7" fill="#1A2B25" stroke="#496153"/><text x="92.0" y="375" font-family="monospace" font-size="12" text-anchor="middle" fill="#EAE4D7">Qdrant</text><rect x="206" y="354" width="88" height="32" rx="7" fill="#1A2B25" stroke="#496153"/><text x="250.0" y="375" font-family="monospace" font-size="12" text-anchor="middle" fill="#EAE4D7">Git</text><rect x="364" y="354" width="98" height="32" rx="7" fill="#1A2B25" stroke="#496153"/><text x="413.0" y="375" font-family="monospace" font-size="12" text-anchor="middle" fill="#EAE4D7">Cloudflare</text><rect x="48" y="402" width="88" height="32" rx="7" fill="#1A2B25" stroke="#496153"/><text x="92.0" y="423" font-family="monospace" font-size="12" text-anchor="middle" fill="#EAE4D7">GCP</text><rect x="562" y="254" width="510" height="166" rx="12" fill="#0D1715" stroke="#354B40"/><text x="582" y="284" font-family="monospace" font-size="12" letter-spacing="2" fill="#C6A56A">04 / AI &amp; INTELLIGENCE</text><rect x="582" y="306" width="138" height="32" rx="7" fill="#1A2B25" stroke="#496153"/><text x="651.0" y="327" font-family="monospace" font-size="12" text-anchor="middle" fill="#EAE4D7">LLM integration</text><rect x="740" y="306" width="88" height="32" rx="7" fill="#1A2B25" stroke="#496153"/><text x="784.0" y="327" font-family="monospace" font-size="12" text-anchor="middle" fill="#EAE4D7">RAG</text><rect x="898" y="306" width="98" height="32" rx="7" fill="#1A2B25" stroke="#496153"/><text x="947.0" y="327" font-family="monospace" font-size="12" text-anchor="middle" fill="#EAE4D7">Embeddings</text><rect x="582" y="354" width="122" height="32" rx="7" fill="#1A2B25" stroke="#496153"/><text x="643.0" y="375" font-family="monospace" font-size="12" text-anchor="middle" fill="#EAE4D7">Vector search</text><rect x="740" y="354" width="90" height="32" rx="7" fill="#1A2B25" stroke="#496153"/><text x="785.0" y="375" font-family="monospace" font-size="12" text-anchor="middle" fill="#EAE4D7">LangChain</text><rect x="898" y="354" width="88" height="32" rx="7" fill="#1A2B25" stroke="#496153"/><text x="942.0" y="375" font-family="monospace" font-size="12" text-anchor="middle" fill="#EAE4D7">Gemini</text><rect x="582" y="402" width="88" height="32" rx="7" fill="#1A2B25" stroke="#496153"/><text x="626.0" y="423" font-family="monospace" font-size="12" text-anchor="middle" fill="#EAE4D7">Groq</text><text x="550" y="425" font-family="monospace" font-size="10" text-anchor="middle" letter-spacing="3" fill="#A9B2A5">TOOLS CHANGE  /  ENGINEERING THINKING COMPOUNDS</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="540" viewBox="0 0 1100 540">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1512"/><stop offset=".58" stop-color="#101B17"/><stop offset="1" stop-color="#111713"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#856D42"/><stop offset=".5" stop-color="#E0C58C"/><stop offset="1" stop-color="#856D42"/></linearGradient>
+ <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#D3C095" stroke-opacity=".035" stroke-width="1"/></pattern>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur in="SourceAlpha" stdDeviation="7"/><feOffset dy="3"/><feComponentTransfer><feFuncA type="linear" slope=".22"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1100" height="540" rx="22" fill="url(#bg)"/>
+<rect width="1100" height="540" rx="22" fill="url(#grid)"/>
+<rect x="1" y="1" width="1098" height="538" rx="21" fill="none" stroke="#344A3E" stroke-opacity=".9"/>
+<path d="M28 24H1072" stroke="url(#gold)" stroke-opacity=".55"/>
+<text x="30" y="54" fill="#C7A66B" font-family="monospace" font-size="11" letter-spacing="3.2">TECHNICAL FIELD NOTES  /  002</text>
+<text x="30" y="99" fill="#EDE7D9" font-family="Georgia,serif" font-size="34">The engineering toolkit</text>
+<text x="1070" y="53" text-anchor="end" fill="#A5B1A5" font-family="monospace" font-size="10" letter-spacing="2">STACK INDEX  /  2026</text>
+<text x="1070" y="91" text-anchor="end" fill="#A5B1A5" font-family="Georgia,serif" font-size="14" font-style="italic">A practical stack for turning ideas into systems.</text>
+<path d="M30 112H1070" stroke="#435449" stroke-opacity=".8"/>
+<g filter="url(#shadow)">
+      <rect x="28" y="132" width="506" height="178" rx="13" fill="#101A17" stroke="#2C4037"/>
+      <path d="M29 146Q29 133 42 133H520Q533 133 533 146" fill="none" stroke="#C7A66B" stroke-opacity=".45"/>
+      <text x="48" y="167" fill="#C7A66B" font-family="monospace" font-size="11" letter-spacing="2">01  /  DISCIPLINE</text>
+      <text x="48" y="193" fill="#EDE7D9" font-family="Georgia,serif" font-size="19">APPLICATION ENGINEERING</text>
+      <text x="514" y="167" fill="#A5B1A5" text-anchor="end" font-family="monospace" font-size="8.5" letter-spacing="1">INTERFACES / COMPONENTS / EXPERIENCE</text>
+      <path d="M48 208H514" stroke="#33483D"/>
+    </g><g>
+          <rect x="48" y="220" width="145" height="39" rx="7" fill="#0C1512" stroke="#33473D"/>
+          <rect x="48" y="227" width="3" height="25" rx="1.5" fill="#4C9BE8"/>
+          <rect x="59" y="228" width="24" height="23" rx="5" fill="#4C9BE8" fill-opacity=".14" stroke="#4C9BE8" stroke-opacity=".42"/>
+          <text x="71" y="243.5" text-anchor="middle" dominant-baseline="middle" fill="#4C9BE8" font-family="monospace" font-size="10" font-weight="bold">TS</text>
+          <text x="92" y="244" fill="#EDE7D9" font-family="Arial,sans-serif" font-size="12.5">TypeScript</text>
+        </g><g>
+          <rect x="203" y="220" width="145" height="39" rx="7" fill="#0C1512" stroke="#33473D"/>
+          <rect x="203" y="227" width="3" height="25" rx="1.5" fill="#E7C84A"/>
+          <rect x="214" y="228" width="24" height="23" rx="5" fill="#E7C84A" fill-opacity=".14" stroke="#E7C84A" stroke-opacity=".42"/>
+          <text x="226" y="243.5" text-anchor="middle" dominant-baseline="middle" fill="#E7C84A" font-family="monospace" font-size="10" font-weight="bold">JS</text>
+          <text x="247" y="244" fill="#EDE7D9" font-family="Arial,sans-serif" font-size="12.5">JavaScript</text>
+        </g><g>
+          <rect x="358" y="220" width="145" height="39" rx="7" fill="#0C1512" stroke="#33473D"/>
+          <rect x="358" y="227" width="3" height="25" rx="1.5" fill="#62CBEA"/>
+          <rect x="369" y="228" width="24" height="23" rx="5" fill="#62CBEA" fill-opacity=".14" stroke="#62CBEA" stroke-opacity=".42"/>
+          <text x="381" y="243.5" text-anchor="middle" dominant-baseline="middle" fill="#62CBEA" font-family="monospace" font-size="10" font-weight="bold">RE</text>
+          <text x="402" y="244" fill="#EDE7D9" font-family="Arial,sans-serif" font-size="12.5">React</text>
+        </g><g>
+          <rect x="48" y="267" width="145" height="39" rx="7" fill="#0C1512" stroke="#33473D"/>
+          <rect x="48" y="274" width="3" height="25" rx="1.5" fill="#E8E8E2"/>
+          <rect x="59" y="275" width="24" height="23" rx="5" fill="#E8E8E2" fill-opacity=".14" stroke="#E8E8E2" stroke-opacity=".42"/>
+          <text x="71" y="290.5" text-anchor="middle" dominant-baseline="middle" fill="#E8E8E2" font-family="monospace" font-size="10" font-weight="bold">N</text>
+          <text x="92" y="291" fill="#EDE7D9" font-family="Arial,sans-serif" font-size="12.5">Next.js</text>
+        </g><g>
+          <rect x="203" y="267" width="145" height="39" rx="7" fill="#0C1512" stroke="#33473D"/>
+          <rect x="203" y="274" width="3" height="25" rx="1.5" fill="#62B5AE"/>
+          <rect x="214" y="275" width="24" height="23" rx="5" fill="#62B5AE" fill-opacity=".14" stroke="#62B5AE" stroke-opacity=".42"/>
+          <text x="226" y="290.5" text-anchor="middle" dominant-baseline="middle" fill="#62B5AE" font-family="monospace" font-size="10" font-weight="bold">TW</text>
+          <text x="247" y="291" fill="#EDE7D9" font-family="Arial,sans-serif" font-size="12.5">Tailwind CSS</text>
+        </g><g>
+          <rect x="358" y="267" width="145" height="39" rx="7" fill="#0C1512" stroke="#33473D"/>
+          <rect x="358" y="274" width="3" height="25" rx="1.5" fill="#E47D58"/>
+          <rect x="369" y="275" width="24" height="23" rx="5" fill="#E47D58" fill-opacity=".14" stroke="#E47D58" stroke-opacity=".42"/>
+          <text x="381" y="290.5" text-anchor="middle" dominant-baseline="middle" fill="#E47D58" font-family="monospace" font-size="10" font-weight="bold">HC</text>
+          <text x="402" y="291" fill="#EDE7D9" font-family="Arial,sans-serif" font-size="12.5">HTML / CSS</text>
+        </g><g filter="url(#shadow)">
+      <rect x="566" y="132" width="506" height="178" rx="13" fill="#101A17" stroke="#2C4037"/>
+      <path d="M567 146Q567 133 580 133H1058Q1071 133 1071 146" fill="none" stroke="#C7A66B" stroke-opacity=".45"/>
+      <text x="586" y="167" fill="#C7A66B" font-family="monospace" font-size="11" letter-spacing="2">02  /  DISCIPLINE</text>
+      <text x="586" y="193" fill="#EDE7D9" font-family="Georgia,serif" font-size="19">BACKEND &amp; RUNTIMES</text>
+      <text x="1052" y="167" fill="#A5B1A5" text-anchor="end" font-family="monospace" font-size="8.5" letter-spacing="1">APIS / SERVICES / EXECUTION</text>
+      <path d="M586 208H1052" stroke="#33483D"/>
+    </g><g>
+          <rect x="586" y="220" width="145" height="39" rx="7" fill="#0C1512" stroke="#33473D"/>
+          <rect x="586" y="227" width="3" height="25" rx="1.5" fill="#80C66A"/>
+          <rect x="597" y="228" width="24" height="23" rx="5" fill="#80C66A" fill-opacity=".14" stroke="#80C66A" stroke-opacity=".42"/>
+          <text x="609" y="243.5" text-anchor="middle" dominant-baseline="middle" fill="#80C66A" font-family="monospace" font-size="10" font-weight="bold">JS</text>
+          <text x="630" y="244" fill="#EDE7D9" font-family="Arial,sans-serif" font-size="12.5">Node.js</text>
+        </g><g>
+          <rect x="741" y="220" width="145" height="39" rx="7" fill="#0C1512" stroke="#33473D"/>
+          <rect x="741" y="227" width="3" height="25" rx="1.5" fill="#D9D9D0"/>
+          <rect x="752" y="228" width="24" height="23" rx="5" fill="#D9D9D0" fill-opacity=".14" stroke="#D9D9D0" stroke-opacity=".42"/>
+          <text x="764" y="243.5" text-anchor="middle" dominant-baseline="middle" fill="#D9D9D0" font-family="monospace" font-size="10" font-weight="bold">EX</text>
+          <text x="785" y="244" fill="#EDE7D9" font-family="Arial,sans-serif" font-size="12.5">Express</text>
+        </g><g>
+          <rect x="896" y="220" width="145" height="39" rx="7" fill="#0C1512" stroke="#33473D"/>
+          <rect x="896" y="227" width="3" height="25" rx="1.5" fill="#E0C15A"/>
+          <rect x="907" y="228" width="24" height="23" rx="5" fill="#E0C15A" fill-opacity=".14" stroke="#E0C15A" stroke-opacity=".42"/>
+          <text x="919" y="243.5" text-anchor="middle" dominant-baseline="middle" fill="#E0C15A" font-family="monospace" font-size="10" font-weight="bold">PY</text>
+          <text x="940" y="244" fill="#EDE7D9" font-family="Arial,sans-serif" font-size="12.5">Python</text>
+        </g><g>
+          <rect x="586" y="267" width="145" height="39" rx="7" fill="#0C1512" stroke="#33473D"/>
+          <rect x="586" y="274" width="3" height="25" rx="1.5" fill="#42BCA5"/>
+          <rect x="597" y="275" width="24" height="23" rx="5" fill="#42BCA5" fill-opacity=".14" stroke="#42BCA5" stroke-opacity=".42"/>
+          <text x="609" y="290.5" text-anchor="middle" dominant-baseline="middle" fill="#42BCA5" font-family="monospace" font-size="10" font-weight="bold">FA</text>
+          <text x="630" y="291" fill="#EDE7D9" font-family="Arial,sans-serif" font-size="12.5">FastAPI</text>
+        </g><g>
+          <rect x="741" y="267" width="145" height="39" rx="7" fill="#0C1512" stroke="#33473D"/>
+          <rect x="741" y="274" width="3" height="25" rx="1.5" fill="#D4D6C9"/>
+          <rect x="752" y="275" width="24" height="23" rx="5" fill="#D4D6C9" fill-opacity=".14" stroke="#D4D6C9" stroke-opacity=".42"/>
+          <text x="764" y="290.5" text-anchor="middle" dominant-baseline="middle" fill="#D4D6C9" font-family="monospace" font-size="10" font-weight="bold">FL</text>
+          <text x="785" y="291" fill="#EDE7D9" font-family="Arial,sans-serif" font-size="12.5">Flask</text>
+        </g><g>
+          <rect x="896" y="267" width="145" height="39" rx="7" fill="#0C1512" stroke="#33473D"/>
+          <rect x="896" y="274" width="3" height="25" rx="1.5" fill="#5FADE5"/>
+          <rect x="907" y="275" width="24" height="23" rx="5" fill="#5FADE5" fill-opacity=".14" stroke="#5FADE5" stroke-opacity=".42"/>
+          <text x="919" y="290.5" text-anchor="middle" dominant-baseline="middle" fill="#5FADE5" font-family="monospace" font-size="10" font-weight="bold">DK</text>
+          <text x="940" y="291" fill="#EDE7D9" font-family="Arial,sans-serif" font-size="12.5">Docker</text>
+        </g><g filter="url(#shadow)">
+      <rect x="28" y="326" width="506" height="178" rx="13" fill="#101A17" stroke="#2C4037"/>
+      <path d="M29 340Q29 327 42 327H520Q533 327 533 340" fill="none" stroke="#C7A66B" stroke-opacity=".45"/>
+      <text x="48" y="361" fill="#C7A66B" font-family="monospace" font-size="11" letter-spacing="2">03  /  DISCIPLINE</text>
+      <text x="48" y="387" fill="#EDE7D9" font-family="Georgia,serif" font-size="19">DATA &amp; INFRASTRUCTURE</text>
+      <text x="514" y="361" fill="#A5B1A5" text-anchor="end" font-family="monospace" font-size="8.5" letter-spacing="1">STORAGE / CACHING / DELIVERY</text>
+      <path d="M48 402H514" stroke="#33483D"/>
+    </g><g>
+          <rect x="48" y="414" width="145" height="39" rx="7" fill="#0C1512" stroke="#33473D"/>
+          <rect x="48" y="421" width="3" height="25" rx="1.5" fill="#58B98B"/>
+          <rect x="59" y="422" width="24" height="23" rx="5" fill="#58B98B" fill-opacity=".14" stroke="#58B98B" stroke-opacity=".42"/>
+          <text x="71" y="437.5" text-anchor="middle" dominant-baseline="middle" fill="#58B98B" font-family="monospace" font-size="10" font-weight="bold">DB</text>
+          <text x="92" y="438" fill="#EDE7D9" font-family="Arial,sans-serif" font-size="12.5">MongoDB</text>
+        </g><g>
+          <rect x="203" y="414" width="145" height="39" rx="7" fill="#0C1512" stroke="#33473D"/>
+          <rect x="203" y="421" width="3" height="25" rx="1.5" fill="#77A9D7"/>
+          <rect x="214" y="422" width="24" height="23" rx="5" fill="#77A9D7" fill-opacity=".14" stroke="#77A9D7" stroke-opacity=".42"/>
+          <text x="226" y="437.5" text-anchor="middle" dominant-baseline="middle" fill="#77A9D7" font-family="monospace" font-size="10" font-weight="bold">PG</text>
+          <text x="247" y="438" fill="#EDE7D9" font-family="Arial,sans-serif" font-size="12.5">PostgreSQL</text>
+        </g><g>
+          <rect x="358" y="414" width="145" height="39" rx="7" fill="#0C1512" stroke="#33473D"/>
+          <rect x="358" y="421" width="3" height="25" rx="1.5" fill="#DB685E"/>
+          <rect x="369" y="422" width="24" height="23" rx="5" fill="#DB685E" fill-opacity=".14" stroke="#DB685E" stroke-opacity=".42"/>
+          <text x="381" y="437.5" text-anchor="middle" dominant-baseline="middle" fill="#DB685E" font-family="monospace" font-size="10" font-weight="bold">RD</text>
+          <text x="402" y="438" fill="#EDE7D9" font-family="Arial,sans-serif" font-size="12.5">Redis</text>
+        </g><g>
+          <rect x="48" y="461" width="145" height="39" rx="7" fill="#0C1512" stroke="#33473D"/>
+          <rect x="48" y="468" width="3" height="25" rx="1.5" fill="#A58ADB"/>
+          <rect x="59" y="469" width="24" height="23" rx="5" fill="#A58ADB" fill-opacity=".14" stroke="#A58ADB" stroke-opacity=".42"/>
+          <text x="71" y="484.5" text-anchor="middle" dominant-baseline="middle" fill="#A58ADB" font-family="monospace" font-size="10" font-weight="bold">QD</text>
+          <text x="92" y="485" fill="#EDE7D9" font-family="Arial,sans-serif" font-size="12.5">Qdrant</text>
+        </g><g>
+          <rect x="203" y="461" width="145" height="39" rx="7" fill="#0C1512" stroke="#33473D"/>
+          <rect x="203" y="468" width="3" height="25" rx="1.5" fill="#6DA7E8"/>
+          <rect x="214" y="469" width="24" height="23" rx="5" fill="#6DA7E8" fill-opacity=".14" stroke="#6DA7E8" stroke-opacity=".42"/>
+          <text x="226" y="484.5" text-anchor="middle" dominant-baseline="middle" fill="#6DA7E8" font-family="monospace" font-size="10" font-weight="bold">GC</text>
+          <text x="247" y="485" fill="#EDE7D9" font-family="Arial,sans-serif" font-size="12.5">Google Cloud</text>
+        </g><g>
+          <rect x="358" y="461" width="145" height="39" rx="7" fill="#0C1512" stroke="#33473D"/>
+          <rect x="358" y="468" width="3" height="25" rx="1.5" fill="#DFA15D"/>
+          <rect x="369" y="469" width="24" height="23" rx="5" fill="#DFA15D" fill-opacity=".14" stroke="#DFA15D" stroke-opacity=".42"/>
+          <text x="381" y="484.5" text-anchor="middle" dominant-baseline="middle" fill="#DFA15D" font-family="monospace" font-size="10" font-weight="bold">CF</text>
+          <text x="402" y="485" fill="#EDE7D9" font-family="Arial,sans-serif" font-size="12.5">Cloudflare</text>
+        </g><g filter="url(#shadow)">
+      <rect x="566" y="326" width="506" height="178" rx="13" fill="#101A17" stroke="#2C4037"/>
+      <path d="M567 340Q567 327 580 327H1058Q1071 327 1071 340" fill="none" stroke="#C7A66B" stroke-opacity=".45"/>
+      <text x="586" y="361" fill="#C7A66B" font-family="monospace" font-size="11" letter-spacing="2">04  /  DISCIPLINE</text>
+      <text x="586" y="387" fill="#EDE7D9" font-family="Georgia,serif" font-size="19">AI &amp; KNOWLEDGE SYSTEMS</text>
+      <text x="1052" y="361" fill="#A5B1A5" text-anchor="end" font-family="monospace" font-size="8.5" letter-spacing="1">MODELS / RETRIEVAL / ORCHESTRATION</text>
+      <path d="M586 402H1052" stroke="#33483D"/>
+    </g><g>
+          <rect x="586" y="414" width="145" height="39" rx="7" fill="#0C1512" stroke="#33473D"/>
+          <rect x="586" y="421" width="3" height="25" rx="1.5" fill="#D4B879"/>
+          <rect x="597" y="422" width="24" height="23" rx="5" fill="#D4B879" fill-opacity=".14" stroke="#D4B879" stroke-opacity=".42"/>
+          <text x="609" y="437.5" text-anchor="middle" dominant-baseline="middle" fill="#D4B879" font-family="monospace" font-size="10" font-weight="bold">G</text>
+          <text x="630" y="438" fill="#EDE7D9" font-family="Arial,sans-serif" font-size="12.5">Groq</text>
+        </g><g>
+          <rect x="741" y="414" width="145" height="39" rx="7" fill="#0C1512" stroke="#33473D"/>
+          <rect x="741" y="421" width="3" height="25" rx="1.5" fill="#8D9CF0"/>
+          <rect x="752" y="422" width="24" height="23" rx="5" fill="#8D9CF0" fill-opacity=".14" stroke="#8D9CF0" stroke-opacity=".42"/>
+          <text x="764" y="437.5" text-anchor="middle" dominant-baseline="middle" fill="#8D9CF0" font-family="monospace" font-size="10" font-weight="bold">GE</text>
+          <text x="785" y="438" fill="#EDE7D9" font-family="Arial,sans-serif" font-size="12.5">Gemini</text>
+        </g><g>
+          <rect x="896" y="414" width="145" height="39" rx="7" fill="#0C1512" stroke="#33473D"/>
+          <rect x="896" y="421" width="3" height="25" rx="1.5" fill="#7DB78B"/>
+          <rect x="907" y="422" width="24" height="23" rx="5" fill="#7DB78B" fill-opacity=".14" stroke="#7DB78B" stroke-opacity=".42"/>
+          <text x="919" y="437.5" text-anchor="middle" dominant-baseline="middle" fill="#7DB78B" font-family="monospace" font-size="10" font-weight="bold">LC</text>
+          <text x="940" y="438" fill="#EDE7D9" font-family="Arial,sans-serif" font-size="12.5">LangChain</text>
+        </g><g>
+          <rect x="586" y="461" width="145" height="39" rx="7" fill="#0C1512" stroke="#33473D"/>
+          <rect x="586" y="468" width="3" height="25" rx="1.5" fill="#E3B76A"/>
+          <rect x="597" y="469" width="24" height="23" rx="5" fill="#E3B76A" fill-opacity=".14" stroke="#E3B76A" stroke-opacity=".42"/>
+          <text x="609" y="484.5" text-anchor="middle" dominant-baseline="middle" fill="#E3B76A" font-family="monospace" font-size="10" font-weight="bold">HF</text>
+          <text x="630" y="485" fill="#EDE7D9" font-family="Arial,sans-serif" font-size="12.5">Hugging Face</text>
+        </g><g>
+          <rect x="741" y="461" width="145" height="39" rx="7" fill="#0C1512" stroke="#33473D"/>
+          <rect x="741" y="468" width="3" height="25" rx="1.5" fill="#76B9B3"/>
+          <rect x="752" y="469" width="24" height="23" rx="5" fill="#76B9B3" fill-opacity=".14" stroke="#76B9B3" stroke-opacity=".42"/>
+          <text x="764" y="484.5" text-anchor="middle" dominant-baseline="middle" fill="#76B9B3" font-family="monospace" font-size="9" font-weight="bold">RAG</text>
+          <text x="785" y="485" fill="#EDE7D9" font-family="Arial,sans-serif" font-size="12.5">RAG pipelines</text>
+        </g><g>
+          <rect x="896" y="461" width="145" height="39" rx="7" fill="#0C1512" stroke="#33473D"/>
+          <rect x="896" y="468" width="3" height="25" rx="1.5" fill="#A78BD7"/>
+          <rect x="907" y="469" width="24" height="23" rx="5" fill="#A78BD7" fill-opacity=".14" stroke="#A78BD7" stroke-opacity=".42"/>
+          <text x="919" y="484.5" text-anchor="middle" dominant-baseline="middle" fill="#A78BD7" font-family="monospace" font-size="10" font-weight="bold">V</text>
+          <text x="940" y="485" fill="#EDE7D9" font-family="Arial,sans-serif" font-size="12.5">Vector search</text>
+        </g>
+<path d="M30 520H1070" stroke="#435449" stroke-opacity=".75"/>
+<circle cx="550" cy="520" r="3" fill="#C7A66B"/>
+<text x="30" y="531" fill="#A5B1A5" font-family="monospace" font-size="8.5" letter-spacing="1.8">TOOLS CHANGE  /  ENGINEERING THINKING COMPOUNDS</text>
+<text x="1070" y="531" text-anchor="end" fill="#A5B1A5" font-family="monospace" font-size="8.5" letter-spacing="1.8">LOKESH UMREDKAR  ·  02</text>
+</svg>
