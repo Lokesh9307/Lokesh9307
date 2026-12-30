@@ -185,14 +185,6 @@
 
 <!-- 04 / SYSTEMS THINKING -->
 
-<p align="center">
-  <img
-    src="assets/chapter.svg"
-    width="100%"
-    alt="Engineering Field Journal"
-  />
-</p>
-
 <h2 align="center">04 / SYSTEMS THINKING</h2>
 
 <p align="center">
