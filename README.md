@@ -51,16 +51,6 @@
 
 <br/>
 
-<!-- 02 / CHAPTER DIVIDER -->
-
-<p align="center">
-  <img
-    src="assets/chapter.svg"
-    width="100%"
-    alt="Engineering Field Journal"
-  />
-</p>
-
 <!-- 02 / ENGINEERING TOOLKIT -->
 
 <p align="center">
@@ -257,13 +247,6 @@
 
 <!-- 05 / CONTRIBUTION TRACE -->
 
-<p align="center">
-  <img
-    src="assets/chapter.svg"
-    width="100%"
-    alt="Engineering Field Journal"
-  />
-</p>
 
 <h2 align="center">05 / CONTRIBUTION TRACE</h2>
 
